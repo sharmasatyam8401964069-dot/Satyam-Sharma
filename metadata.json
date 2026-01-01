@@ -1,0 +1,7 @@
+{
+  "name": "Krishna Appliance Repair",
+  "description": "Premium appliance repair services in Surat specializing in AC, washing machines, and refrigerators.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
